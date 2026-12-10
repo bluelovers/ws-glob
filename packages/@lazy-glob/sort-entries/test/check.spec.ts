@@ -1,6 +1,6 @@
 /// <reference types="node" />
 import { describe, test } from 'node:test';
-import { globToTree } from 'glob-tree-list/src/index';
+import { globToTree } from '../../../glob-tree-list/src/index';
 import { inspect } from "util";
 import { sort, entries_sort, entries_reduce } from '../src/index';
 
