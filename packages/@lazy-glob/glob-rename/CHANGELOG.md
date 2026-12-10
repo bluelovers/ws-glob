@@ -3,6 +3,20 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.0.9](https://github.com/bluelovers/ws-glob/compare/@lazy-glob/glob-rename@1.0.8...@lazy-glob/glob-rename@1.0.9) (2026-12-10)
+
+
+
+### 🛠　Build System
+
+* **workspace:** 優化工作區配置與測試環境架構 ([c69d20c](https://github.com/bluelovers/ws-glob/commit/c69d20cbd777bb494ce649fcc7650cd5e973e261))
+
+
+### ♻️　Chores
+
+* **config:** 將套件管理工具從 yarn 切換至 pnpm ([acb2cc5](https://github.com/bluelovers/ws-glob/commit/acb2cc5a41bab6cd95c41c204d97aaf7cfa6dd99))
+
+
 ## [1.0.8](https://github.com/bluelovers/ws-glob/compare/@lazy-glob/glob-rename@1.0.7...@lazy-glob/glob-rename@1.0.8) (2024-02-03)
 
 

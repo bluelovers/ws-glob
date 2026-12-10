@@ -58,8 +58,8 @@ importers:
         specifier: ^3.0.4
         version: 3.0.4
       '@lazy-glob/rename':
-        specifier: ^1.0.8
-        version: 1.0.8
+        specifier: ^1.0.9
+        version: link:../rename
       fs-extra:
         specifier: ^11.4.1
         version: 11.4.1
@@ -82,17 +82,17 @@ importers:
         specifier: ^2.0.17
         version: 2.0.17
       '@lazy-glob/util':
-        specifier: ^1.0.12
-        version: 1.0.12
+        specifier: ^1.0.13
+        version: link:../util
 
   packages/@lazy-glob/sort-tree:
     dependencies:
       '@lazy-glob/sort-entries':
-        specifier: ^1.0.12
-        version: 1.0.12
+        specifier: ^1.0.13
+        version: link:../sort-entries
       '@lazy-glob/util':
-        specifier: ^1.0.12
-        version: 1.0.12
+        specifier: ^1.0.13
+        version: link:../util
       '@node-novel/normalize':
         specifier: ^2.0.0
         version: 2.0.0(ts-toolbelt@9.6.0)
@@ -100,8 +100,8 @@ importers:
         specifier: ^1.0.23
         version: 1.0.23
       glob-tree-list:
-        specifier: ^2.0.3
-        version: 2.0.3(ts-toolbelt@9.6.0)
+        specifier: ^2.0.4
+        version: link:../../glob-tree-list
       tslib:
         specifier: ^2.0.0
         version: 2.9.1
@@ -155,11 +155,11 @@ importers:
         specifier: ^2.0.17
         version: 2.0.17
       '@lazy-glob/sort-entries':
-        specifier: ^1.0.12
-        version: 1.0.12
+        specifier: ^1.0.13
+        version: link:../@lazy-glob/sort-entries
       '@lazy-glob/util':
-        specifier: ^1.0.12
-        version: 1.0.12
+        specifier: ^1.0.13
+        version: link:../@lazy-glob/util
       upath2:
         specifier: ^3.1.29
         version: 3.1.29(ts-toolbelt@9.6.0)
@@ -167,11 +167,11 @@ importers:
   packages/node-novel-globby:
     dependencies:
       '@lazy-glob/sort-tree':
-        specifier: ^1.0.13
-        version: 1.0.13(ts-toolbelt@9.6.0)
+        specifier: ^1.0.14
+        version: link:../@lazy-glob/sort-tree
       '@lazy-glob/util':
-        specifier: ^1.0.12
-        version: 1.0.12
+        specifier: ^1.0.13
+        version: link:../@lazy-glob/util
       '@node-novel/normalize':
         specifier: ^2.0.0
         version: 2.0.0(ts-toolbelt@9.6.0)
@@ -188,8 +188,8 @@ importers:
         specifier: ^3.7.2
         version: 3.7.2
       glob-tree-list:
-        specifier: ^2.0.3
-        version: 2.0.3(ts-toolbelt@9.6.0)
+        specifier: ^2.0.4
+        version: link:../glob-tree-list
       globby:
         specifier: <12 >=11.1.0
         version: 11.1.0
@@ -582,18 +582,6 @@ packages:
   '@lazy-cjk/zh2num@1.0.5':
     resolution: {integrity: sha512-JJpyinCTDAmJepytEAMzNA8ivD9JnCVdLbGtcNCFgfYSy7CJlE0KgUcIwI6E3AmBYOn7Ml3teVc24cYOjB9Hhw==}
 
-  '@lazy-glob/rename@1.0.8':
-    resolution: {integrity: sha512-01fSRBjrmAYHbBJsSswzdljfP9/2aBpumufnt3bq9qwxPcIHqvnIMEhrr7tAO+w8Joyo6IYXmYOeI3KBVy+EFg==}
-
-  '@lazy-glob/sort-entries@1.0.12':
-    resolution: {integrity: sha512-4mhjgEIduj23GD7gdTPNYprucmKf5d0CbIEd1o54+wzZyZLRk0mLNxVfRMok2art1A4JjPMsZv8C6AXifcLvWw==}
-
-  '@lazy-glob/sort-tree@1.0.13':
-    resolution: {integrity: sha512-NcQVMaibNNhZfG2K/WwGEgS+UwyIpQkuNSxWL4I/cbFmsQR5nPccsWTDmtUVp69Tl0v5DHMBTSJ5Sk1ugv4kyQ==}
-
-  '@lazy-glob/util@1.0.12':
-    resolution: {integrity: sha512-7zT1wHP3lMfSdlS+1KKrMj1qZmrKXsCHzHNsdHvI12UclJxMAIr0PLVBvAbp+imKhgoGNEnkhj12jga1nT4oCQ==}
-
   '@lazy-node/sanitize-filename@1.0.17':
     resolution: {integrity: sha512-D9nREc8T/RFwVycB/FXmEDBTYFXJN8jMy0l8IvnJKOOHKhgquXd7WTcB+InDkV33m4aZqISxDBt0VWWrg42F8g==}
 
@@ -602,9 +590,6 @@ packages:
 
   '@lazy-node/windows-unsafe-filename@1.0.18':
     resolution: {integrity: sha512-jT64pfSiLzNdLOTQj6h01d+/Vvr0Es4DBpJr/vQ5SWEBCC4JeDNGq4vZXhfmOohDaiLNck3koGwyZD0gLl4l+A==}
-
-  '@node-novel/normalize@1.0.33':
-    resolution: {integrity: sha512-2AIkLAhemJCuAlPie21lSciIHlvZJuYjR1VB8t3abT4toqnZ2i/syNUtjd2tsv27nTa6d0PZDU7zbtxDoLQV6w==}
 
   '@node-novel/normalize@2.0.0':
     resolution: {integrity: sha512-DoR2rs2BNWtNZrdBUR2fRCmORwVMcRb9EmX0YINkYbEGUA2PyokFCmDlYK1+QPh4oQ2zQk5/UY9KtHVvplvtEg==}
@@ -1328,9 +1313,6 @@ packages:
   glob-parent@5.1.2:
     resolution: {integrity: sha512-AOIgSQCepiJYwP3ARnGx+5VnTu2HBYdzbGP45eLw1vr3zB3vZLeyed1sC9hnbcOc9/SrMyM5RPQrkGz4aS9Zow==}
     engines: {node: '>= 6'}
-
-  glob-tree-list@2.0.3:
-    resolution: {integrity: sha512-6NKErUz7fxYRosOeszM6XAq6sNYq1W5/a6YPMr/DGgFZLIG17w8b6v0xP17gj9pCf7fOV/PvYPkMzx2ihiIJTA==}
 
   glob@10.5.0:
     resolution: {integrity: sha512-DfXN8DfhJ7NH3Oe7cFmu3NCu1wKbkReJ8TorzSAFbSKrlNaQSKfIzqYqVY8zlbs2NLBbWpRiU52GX2PbaBVNkg==}
@@ -2764,31 +2746,6 @@ snapshots:
     transitivePeerDependencies:
       - ts-toolbelt
 
-  '@lazy-glob/rename@1.0.8':
-    dependencies:
-      tslib: 2.9.1
-
-  '@lazy-glob/sort-entries@1.0.12':
-    dependencies:
-      '@bluelovers/string-natural-compare': 2.0.17
-      '@lazy-glob/util': 1.0.12
-
-  '@lazy-glob/sort-tree@1.0.13(ts-toolbelt@9.6.0)':
-    dependencies:
-      '@lazy-glob/sort-entries': 1.0.12
-      '@lazy-glob/util': 1.0.12
-      '@node-novel/normalize': 1.0.33(ts-toolbelt@9.6.0)
-      '@node-novel/sort': 1.0.23
-      glob-tree-list: 2.0.3(ts-toolbelt@9.6.0)
-      tslib: 2.9.1
-    transitivePeerDependencies:
-      - ts-toolbelt
-
-  '@lazy-glob/util@1.0.12':
-    dependencies:
-      globby: 12.2.0
-      tslib: 2.9.1
-
   '@lazy-node/sanitize-filename@1.0.17':
     dependencies:
       '@lazy-node/windows-unsafe-filename': 1.0.18
@@ -2807,16 +2764,6 @@ snapshots:
   '@lazy-node/windows-unsafe-filename@1.0.18':
     dependencies:
       tslib: 2.9.1
-
-  '@node-novel/normalize@1.0.33(ts-toolbelt@9.6.0)':
-    dependencies:
-      '@lazy-cjk/novel-filename': 1.0.60(ts-toolbelt@9.6.0)
-      '@lazy-cjk/zh-slugify': 1.0.96(ts-toolbelt@9.6.0)
-      normalize-num: 1.0.19
-      str-util: 3.0.5(ts-toolbelt@9.6.0)
-      tslib: 2.9.1
-    transitivePeerDependencies:
-      - ts-toolbelt
 
   '@node-novel/normalize@2.0.0(ts-toolbelt@9.6.0)':
     dependencies:
@@ -3565,15 +3512,6 @@ snapshots:
   glob-parent@5.1.2:
     dependencies:
       is-glob: 4.0.3
-
-  glob-tree-list@2.0.3(ts-toolbelt@9.6.0):
-    dependencies:
-      '@bluelovers/string-natural-compare': 2.0.17
-      '@lazy-glob/sort-entries': 1.0.12
-      '@lazy-glob/util': 1.0.12
-      upath2: 3.1.29(ts-toolbelt@9.6.0)
-    transitivePeerDependencies:
-      - ts-toolbelt
 
   glob@10.5.0:
     dependencies:
