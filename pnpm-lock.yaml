@@ -121,9 +121,6 @@ importers:
 
   packages/glob-search:
     dependencies:
-      '@bluelovers/fast-glob':
-        specifier: ^3.0.4
-        version: 3.0.4
       '@bluelovers/string-natural-compare':
         specifier: ^2.0.17
         version: 2.0.17
@@ -136,6 +133,9 @@ importers:
       chai:
         specifier: <5 >=4.4.1
         version: 4.5.0
+      fast-glob:
+        specifier: ^3.3.3
+        version: 3.3.3
       fs-extra:
         specifier: ^11.0.0
         version: 11.4.1

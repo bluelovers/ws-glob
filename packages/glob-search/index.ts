@@ -3,13 +3,16 @@
  */
 
 import { pathExists, pathExistsSync } from 'fs-extra';
-import { EntryItem, sync as syncFastGlob, async as asyncFastGlob, Options } from '@bluelovers/fast-glob';
+import { sync as syncFastGlob, async as asyncFastGlob, type Options, type Entry } from 'fast-glob';
 import Bluebird from 'bluebird';
 import _path from 'path';
+// @ts-ignore
 import { expect } from 'chai';
 import { naturalCompare } from '@bluelovers/string-natural-compare';
 import { ITSOverwrite } from 'ts-type/lib/type/record';
 import { findRoot } from '@yarn-tool/find-root';
+
+type EntryItem = Entry | string;
 
 export function globSearch<T extends EntryItem = string>(pattern: string | string[], options?: IOptions<T>)
 {
@@ -40,7 +43,7 @@ export function globSearch<T extends EntryItem = string>(pattern: string | strin
 
 				opts.cwd = cwd;
 
-				let value = await asyncFastGlob<T>(pattern, opts)
+				let value = await asyncFastGlob(pattern, opts)
 					.catch(function (e)
 					{
 						bool = false;
@@ -193,7 +196,7 @@ export function globSearchSync<T extends EntryItem = string>(pattern: string | s
 
 			try
 			{
-				value = syncFastGlob<T>(pattern, opts);
+				value = syncFastGlob(pattern, opts) as T[];
 			}
 			catch (e)
 			{

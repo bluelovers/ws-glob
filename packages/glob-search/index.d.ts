@@ -1,10 +1,11 @@
 /**
  * Created by user on 2018/12/4/004.
  */
-import { EntryItem, Options } from '@bluelovers/fast-glob';
+import { type Options, type Entry } from 'fast-glob';
 import Bluebird from 'bluebird';
 import { ITSOverwrite } from 'ts-type/lib/type/record';
-export declare function globSearch<T extends EntryItem = string>(pattern: string | string[], options?: IOptions<T>): Bluebird<IReturnValue<T>>;
+type EntryItem = Entry | string;
+export declare function globSearch<T extends EntryItem = string>(pattern: string | string[], options?: IOptions<T>): any;
 export declare function globSearchSync<T extends EntryItem = string>(pattern: string | string[], options?: IOptions<T>): IReturnValueSync<T>;
 export { globSearch as async, globSearchSync as sync, };
 export interface IOptions<T extends EntryItem> extends Options {

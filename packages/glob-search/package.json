@@ -1,6 +1,6 @@
 {
   "name": "glob-search",
-  "version": "2.0.16",
+  "version": "3.0.0",
   "description": "glob search from current cwd up to root or stopPath",
   "keywords": [
     "dir",
@@ -62,11 +62,11 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@bluelovers/fast-glob": "^3.0.4",
     "@bluelovers/string-natural-compare": "^2.0.17",
     "@yarn-tool/find-root": "^2.0.37",
     "bluebird": "^3.0.0",
     "chai": "<5 >=4.4.1",
+    "fast-glob": "^3.3.3",
     "fs-extra": "^11.0.0",
     "ts-type": "^3.0.0",
     "tslib": "^2.0.0",

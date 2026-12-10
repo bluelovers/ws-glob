@@ -3,10 +3,16 @@
  * Created by user on 2018/12/4/004.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports._error = exports.handleArgs = exports.isPromise = exports.sync = exports.async = exports.globSearchSync = exports.globSearch = void 0;
+exports.globSearch = globSearch;
+exports.async = globSearch;
+exports.globSearchSync = globSearchSync;
+exports.sync = globSearchSync;
+exports.isPromise = isPromise;
+exports.handleArgs = handleArgs;
+exports._error = _error;
 const tslib_1 = require("tslib");
 const fs_extra_1 = require("fs-extra");
-const fast_glob_1 = require("@bluelovers/fast-glob");
+const fast_glob_1 = require("fast-glob");
 const bluebird_1 = tslib_1.__importDefault(require("bluebird"));
 const path_1 = tslib_1.__importDefault(require("path"));
 const chai_1 = require("chai");
@@ -121,8 +127,6 @@ function globSearch(pattern, options) {
         }
     });
 }
-exports.globSearch = globSearch;
-exports.async = globSearch;
 function globSearchSync(pattern, options) {
     ({ pattern, options } = handleArgs(pattern, options));
     const path = options.pathLib;
@@ -292,8 +296,6 @@ function globSearchSync(pattern, options) {
         return false;
     }
 }
-exports.globSearchSync = globSearchSync;
-exports.sync = globSearchSync;
 function isPromise(ret) {
     if (bluebird_1.default.is(ret)) {
         return true;
@@ -303,7 +305,6 @@ function isPromise(ret) {
     }
     return false;
 }
-exports.isPromise = isPromise;
 function handleArgs(pattern, options) {
     var _a;
     if (typeof pattern === 'string') {
@@ -383,7 +384,6 @@ function handleArgs(pattern, options) {
         options: opts,
     };
 }
-exports.handleArgs = handleArgs;
 function _error(data, Err = Error) {
     let e = new Err(data.message || data._data);
     // @ts-ignore
@@ -391,6 +391,5 @@ function _error(data, Err = Error) {
     // @ts-ignore
     return e;
 }
-exports._error = _error;
 exports.default = globSearch;
 //# sourceMappingURL=index.js.map
