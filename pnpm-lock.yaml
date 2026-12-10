@@ -49,8 +49,8 @@ importers:
   packages/@lazy-glob/ext-to-glob:
     dependencies:
       regexp-helper-core:
-        specifier: ^2.0.8
-        version: 2.0.13
+        specifier: ^3.0.0
+        version: 3.0.0
 
   packages/@lazy-glob/glob-rename:
     dependencies:
@@ -61,25 +61,25 @@ importers:
         specifier: ^1.0.8
         version: 1.0.8
       fs-extra:
-        specifier: ^11.2.0
+        specifier: ^11.4.1
         version: 11.4.1
       ts-type:
-        specifier: ^3.0.1
+        specifier: ^3.0.24
         version: 3.0.24(ts-toolbelt@9.6.0)
       tslib:
-        specifier: ^2
+        specifier: ^2.0.0
         version: 2.9.1
 
   packages/@lazy-glob/rename:
     dependencies:
       tslib:
-        specifier: ^2
+        specifier: ^2.0.0
         version: 2.9.1
 
   packages/@lazy-glob/sort-entries:
     dependencies:
       '@bluelovers/string-natural-compare':
-        specifier: ^2.0.11
+        specifier: ^2.0.17
         version: 2.0.17
       '@lazy-glob/util':
         specifier: ^1.0.12
@@ -94,8 +94,8 @@ importers:
         specifier: ^1.0.12
         version: 1.0.12
       '@node-novel/normalize':
-        specifier: ^1.0.33
-        version: 1.0.33(ts-toolbelt@9.6.0)
+        specifier: ^2.0.0
+        version: 2.0.0(ts-toolbelt@9.6.0)
       '@node-novel/sort':
         specifier: ^1.0.23
         version: 1.0.23
@@ -103,7 +103,7 @@ importers:
         specifier: ^2.0.3
         version: 2.0.3(ts-toolbelt@9.6.0)
       tslib:
-        specifier: ^2
+        specifier: ^2.0.0
         version: 2.9.1
 
   packages/@lazy-glob/util:
@@ -112,7 +112,7 @@ importers:
         specifier: <13 >=12.2.0
         version: 12.2.0
       tslib:
-        specifier: ^2
+        specifier: ^2.0.0
         version: 2.9.1
     devDependencies:
       '@types/glob':
@@ -125,34 +125,34 @@ importers:
         specifier: ^3.0.4
         version: 3.0.4
       '@bluelovers/string-natural-compare':
-        specifier: ^2.0.11
+        specifier: ^2.0.17
         version: 2.0.17
       '@yarn-tool/find-root':
-        specifier: ^2.0.13
+        specifier: ^2.0.37
         version: 2.0.37(ts-toolbelt@9.6.0)
       bluebird:
-        specifier: ^3
+        specifier: ^3.0.0
         version: 3.7.2
       chai:
         specifier: <5 >=4.4.1
         version: 4.5.0
       fs-extra:
-        specifier: ^11
+        specifier: ^11.0.0
         version: 11.4.1
       ts-type:
-        specifier: ^3
+        specifier: ^3.0.0
         version: 3.0.24(ts-toolbelt@9.6.0)
       tslib:
-        specifier: ^2
+        specifier: ^2.0.0
         version: 2.9.1
       upath2:
-        specifier: ^3
+        specifier: ^3.0.0
         version: 3.1.29(ts-toolbelt@9.6.0)
 
   packages/glob-tree-list:
     dependencies:
       '@bluelovers/string-natural-compare':
-        specifier: ^2.0.11
+        specifier: ^2.0.17
         version: 2.0.17
       '@lazy-glob/sort-entries':
         specifier: ^1.0.12
@@ -161,7 +161,7 @@ importers:
         specifier: ^1.0.12
         version: 1.0.12
       upath2:
-        specifier: ^3.1.19
+        specifier: ^3.1.29
         version: 3.1.29(ts-toolbelt@9.6.0)
 
   packages/node-novel-globby:
@@ -173,8 +173,8 @@ importers:
         specifier: ^1.0.12
         version: 1.0.12
       '@node-novel/normalize':
-        specifier: ^1.0.33
-        version: 1.0.33(ts-toolbelt@9.6.0)
+        specifier: ^2.0.0
+        version: 2.0.0(ts-toolbelt@9.6.0)
       '@node-novel/sort':
         specifier: ^1.0.23
         version: 1.0.23
@@ -194,10 +194,10 @@ importers:
         specifier: <12 >=11.1.0
         version: 11.1.0
       tslib:
-        specifier: ^2
+        specifier: ^2.0.0
         version: 2.9.1
       upath2:
-        specifier: ^3.1.19
+        specifier: ^3.1.29
         version: 3.1.29(ts-toolbelt@9.6.0)
 
 packages:
@@ -605,6 +605,9 @@ packages:
 
   '@node-novel/normalize@1.0.33':
     resolution: {integrity: sha512-2AIkLAhemJCuAlPie21lSciIHlvZJuYjR1VB8t3abT4toqnZ2i/syNUtjd2tsv27nTa6d0PZDU7zbtxDoLQV6w==}
+
+  '@node-novel/normalize@2.0.0':
+    resolution: {integrity: sha512-DoR2rs2BNWtNZrdBUR2fRCmORwVMcRb9EmX0YINkYbEGUA2PyokFCmDlYK1+QPh4oQ2zQk5/UY9KtHVvplvtEg==}
 
   '@node-novel/sort@1.0.23':
     resolution: {integrity: sha512-3g4kcwxGsbPSu/D4KCDRarY+fDXsTv954lysU3VdZP0xa+LStKiPxuHnWyPRM25yHYzgqa1fAoawQ0+5egAAyQ==}
@@ -2812,6 +2815,15 @@ snapshots:
       normalize-num: 1.0.19
       str-util: 3.0.5(ts-toolbelt@9.6.0)
       tslib: 2.9.1
+    transitivePeerDependencies:
+      - ts-toolbelt
+
+  '@node-novel/normalize@2.0.0(ts-toolbelt@9.6.0)':
+    dependencies:
+      '@lazy-cjk/novel-filename': 1.0.60(ts-toolbelt@9.6.0)
+      '@lazy-cjk/zh-slugify': 1.0.96(ts-toolbelt@9.6.0)
+      normalize-num: 1.0.19
+      str-util: 3.0.5(ts-toolbelt@9.6.0)
     transitivePeerDependencies:
       - ts-toolbelt
 

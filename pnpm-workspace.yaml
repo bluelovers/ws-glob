@@ -32,3 +32,5 @@ minimumReleaseAge: 0
 
 # minimumReleaseAgeExclude:
 #   - ts-type
+allowBuilds:
+  '@parcel/watcher': true
