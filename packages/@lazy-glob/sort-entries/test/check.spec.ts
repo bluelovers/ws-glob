@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { describe, test } from 'node:test';
 import { globToTree } from 'glob-tree-list/src/index';
 import { inspect } from "util";
 import { sort, entries_sort, entries_reduce } from '../src/index';
@@ -14,7 +16,7 @@ describe(`no empty`, () =>
 	].forEach(ls =>
 	{
 
-		test(inspect(ls), () =>
+		test(inspect(ls), (t: test.TestContext) =>
 		{
 			let actual = globToTree(ls);
 
@@ -24,12 +26,12 @@ describe(`no empty`, () =>
 
 			let expected = sort(a2);
 
-			expect(actual).toStrictEqual(expected);
-			expect(actual).toStrictEqual(a2);
+			t.assert.deepStrictEqual(actual, expected);
+			t.assert.deepStrictEqual(actual, a2);
 
-			expect(actual).toMatchSnapshot();
-			expect(r).toMatchSnapshot();
-			expect(a1).toMatchSnapshot();
+			t.assert.snapshot(actual);
+			t.assert.snapshot(r);
+			t.assert.snapshot(a1);
 
 		});
 

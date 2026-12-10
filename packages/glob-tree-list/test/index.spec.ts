@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { test } from 'node:test';
 
 import { globToTree, treeToGlob } from '../src';
 // @ts-ignore
@@ -19,20 +21,20 @@ let data = `00020_1章.txt
 00020_3章/3章 16話.txt
 00020_3章/3章 17話.txt`.split("\n");
 
-test(`globToTree / treeToGlob`, () =>
+test(`globToTree / treeToGlob`, (t: test.TestContext) =>
 {
-	let t = globToTree(data);
+	let tree = globToTree(data);
 
-	expect(t).toHaveProperty('00020_2章/', null);
+	t.assert.strictEqual(tree['00020_2章/'], null);
 
-	let actual = sort(t, function (a: any, b: any, cache: any)
+	let actual = sort(tree, function (a: any, b: any, cache: any)
 	{
 		return naturalCompare(_c(a, cache), _c(b, cache));
 	});
 
-	expect(t).toMatchSnapshot();
-	expect(actual).toMatchSnapshot();
-	expect(treeToGlob(actual)).toMatchSnapshot();
+	t.assert.snapshot(tree);
+	t.assert.snapshot(actual);
+	t.assert.snapshot(treeToGlob(actual));
 
 });
 

@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { describe, test } from 'node:test';
 import { inspect } from 'util';
 import { computeName } from '../lib/util/computeName';
 
@@ -27,14 +29,14 @@ describe(`demo`, () =>
 	] as Parameters<typeof computeName>[]).forEach(argv =>
 	{
 
-		test(inspect(argv), () =>
+		test(inspect(argv), (t: test.TestContext) =>
 		{
 
 			let actual = computeName(...argv);
 
 			console.dir(actual);
 
-			expect(actual).toMatchSnapshot();
+			t.assert.snapshot(actual);
 
 		});
 

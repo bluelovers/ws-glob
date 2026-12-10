@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { describe, test } from 'node:test';
 import { globby, globToList, returnGlobList } from '../index';
 import { join, normalize } from 'upath2';
 import { readFileSync } from 'fs-iconv';
@@ -21,7 +23,7 @@ describe(`res2/*.txt`, () =>
 
 	ls.forEach(function (file)
 	{
-		test(file, () =>
+		test(file, (t: test.TestContext) =>
 		{
 			const txt = readFileSync(join(__dirname, file));
 
@@ -34,9 +36,8 @@ describe(`res2/*.txt`, () =>
 			let c = globToList(a, options);
 			let b = returnGlobList(c);
 
-			expect(b).toStrictEqual(a);
-			//expect(actual).toBeInstanceOf(Date);
-			expect(b).toMatchSnapshot();
+			t.assert.deepStrictEqual(b, a);
+			t.assert.snapshot(b);
 
 			Object.entries(c)
 				.forEach(([key, row]) => {
@@ -52,7 +53,7 @@ describe(`res2/*.txt`, () =>
 				})
 			;
 
-			expect(c).toMatchSnapshot();
+			t.assert.snapshot(c);
 
 		});
 	})

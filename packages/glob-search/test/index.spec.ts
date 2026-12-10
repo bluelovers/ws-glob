@@ -1,6 +1,8 @@
+/// <reference types="node" />
+import { test } from 'node:test';
 import { globSearchSync, globSearch } from '../index';
 
-test(`globSearch`, async () =>
+test(`globSearch`, async (t: test.TestContext) =>
 {
 
 	let actual = await globSearch('*/demo.ts', {
@@ -9,23 +11,24 @@ test(`globSearch`, async () =>
 		.tap(function (data)
 		{
 			console.log(data);
-			expect(data.value[0]).toStrictEqual('test/demo.ts')
+			t.assert.strictEqual(data.value[0], 'test/demo.ts')
 		})
 		.catch(console.error)
 	;
 
-	expect(actual).toMatchSnapshot({
-		cwd: expect.any(String),
-		history: expect.any(Array),
-		options: expect.any(Object),
+	t.assert.snapshot({
+		...actual,
+		cwd: '[String]',
+		history: '[Array]',
+		options: '[Object]',
 	});
 
 });
 
-test(`globSearchSync`, () =>
+test(`globSearchSync`, async (t: test.TestContext) =>
 {
 
-	let actual = globSearchSync('*/demo.ts', {
+	let actual = await globSearchSync('*/demo.ts', {
 			disableThrowWhenEmpty: true,
 		})
 		.catch(console.error)
@@ -33,14 +36,15 @@ test(`globSearchSync`, () =>
 		.tap(function (data)
 		{
 			console.log(data);
-			expect(data.value[0]).toStrictEqual('test/demo.ts')
+			t.assert.strictEqual(data.value[0], 'test/demo.ts')
 		})
 	;
 
-	expect(actual).toMatchSnapshot({
-		cwd: expect.any(String),
-		history: expect.any(Array),
-		options: expect.any(Object),
+	t.assert.snapshot({
+		...actual,
+		cwd: '[String]',
+		history: '[Array]',
+		options: '[Object]',
 	});
 
 });
