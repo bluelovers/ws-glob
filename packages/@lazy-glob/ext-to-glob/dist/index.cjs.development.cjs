@@ -10,7 +10,7 @@ function removeDot(ext) {
 function removeDotFromExtensions(arr, fns) {
   return arr.map(input => {
     input = removeDot(input);
-    fns === null || fns === void 0 ? void 0 : fns.forEach(fn => {
+    fns === null || fns === void 0 || fns.forEach(fn => {
       input = fn(input);
     });
     return input;
@@ -23,7 +23,7 @@ function extToRegexpPattern(arr) {
   return `.(${removeDotFromExtensions(arr, [regexpHelperCore.escapeRegExp]).join('|')})$`;
 }
 
-exports["default"] = extToGlob;
+exports.default = extToGlob;
 exports.extToGlob = extToGlob;
 exports.extToRegexpPattern = extToRegexpPattern;
 exports.removeDot = removeDot;

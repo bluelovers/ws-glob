@@ -30,6 +30,7 @@ function entries_reduce(entries) {
       a[k] = entries_reduce(v);
     }
     if (bool) {
+      // @ts-ignore
       a[k][util.SymGlobTree] = bool;
     }
     return a;
@@ -42,7 +43,7 @@ function sort(a, fn = stringNaturalCompare.naturalCompare) {
   return a2;
 }
 
-exports["default"] = sort;
+exports.default = sort;
 exports.entries_reduce = entries_reduce;
 exports.entries_sort = entries_sort;
 exports.sort = sort;

@@ -1,0 +1,27 @@
+exports[`globSearch 1`] = `
+{
+  "value": [
+    "test/demo.ts"
+  ],
+  "cwd": "[String]",
+  "pattern": [
+    "*/demo.ts"
+  ],
+  "options": "[Object]",
+  "history": "[Array]"
+}
+`;
+
+exports[`globSearchSync 1`] = `
+{
+  "value": [
+    "test/demo.ts"
+  ],
+  "cwd": "[String]",
+  "pattern": [
+    "*/demo.ts"
+  ],
+  "options": "[Object]",
+  "history": "[Array]"
+}
+`;

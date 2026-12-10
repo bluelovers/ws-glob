@@ -11,9 +11,9 @@ function removeDot(e) {
 }
 
 function removeDotFromExtensions(e, o) {
-  return e.map((e => (e = removeDot(e), null == o || o.forEach((o => {
+  return e.map(e => (e = removeDot(e), null == o || o.forEach(o => {
     e = o(e);
-  })), e)));
+  }), e));
 }
 
 function extToGlob(e) {

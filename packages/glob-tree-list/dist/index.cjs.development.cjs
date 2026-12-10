@@ -23,11 +23,14 @@ function globToTree(data) {
       let f = a;
       c.forEach(function (e) {
         e += upath2.sep;
+        // @ts-ignore
         f[e] = f[e] || {};
+        // @ts-ignore
         f = f[e];
       });
       f[basename] = isdir ? f[basename] || {} : basename;
       if (isdir) {
+        // @ts-ignore
         f[basename][util.SymGlobTree] = true;
       }
     }
@@ -58,6 +61,7 @@ function treeToGlob(a, d = []) {
     return a;
   }, []);
 }
+// @ts-ignore
 {
   Object.defineProperty(globToTree, "__esModule", {
     value: true

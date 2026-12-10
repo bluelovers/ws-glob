@@ -1,0 +1,113 @@
+exports[`When number of given wildcard in destination glob is higher than in source glob > computeName(names, srcGlob, dstGlob) > should throw an Error 1`] = `
+{
+  "Error": "Invalid glob pattern. Destination glob contains incorrect number or type of wildcard. (** is treated as * in source glob.)"
+}
+`;
+
+exports[`When number of given wildcard in destination glob is higher than in source glob > computeName(names, srcGlob, dstGlob) > should throw an Error 10`] = `
+{
+  "Error": "Invalid glob pattern. Destination glob contains incorrect number or type of wildcard. (** is treated as * in source glob.)"
+}
+`;
+
+exports[`When number of given wildcard in destination glob is higher than in source glob > computeName(names, srcGlob, dstGlob) > should throw an Error 11`] = `
+{
+  "Error": "Invalid glob pattern. Destination glob contains incorrect number or type of wildcard. (** is treated as * in source glob.)"
+}
+`;
+
+exports[`When number of given wildcard in destination glob is higher than in source glob > computeName(names, srcGlob, dstGlob) > should throw an Error 2`] = `
+{
+  "Error": "Invalid glob pattern. Destination glob contains incorrect number or type of wildcard. (** is treated as * in source glob.)"
+}
+`;
+
+exports[`When number of given wildcard in destination glob is higher than in source glob > computeName(names, srcGlob, dstGlob) > should throw an Error 3`] = `
+{
+  "Error": "Invalid glob pattern. Destination glob contains incorrect number or type of wildcard. (** is treated as * in source glob.)"
+}
+`;
+
+exports[`When number of given wildcard in destination glob is higher than in source glob > computeName(names, srcGlob, dstGlob) > should throw an Error 4`] = `
+{
+  "Error": "Invalid glob pattern. Destination glob contains incorrect number or type of wildcard. (** is treated as * in source glob.)"
+}
+`;
+
+exports[`When number of given wildcard in destination glob is higher than in source glob > computeName(names, srcGlob, dstGlob) > should throw an Error 5`] = `
+{
+  "Error": "Invalid glob pattern. Destination glob contains incorrect number or type of wildcard. (** is treated as * in source glob.)"
+}
+`;
+
+exports[`When number of given wildcard in destination glob is higher than in source glob > computeName(names, srcGlob, dstGlob) > should throw an Error 6`] = `
+{
+  "Error": "Invalid glob pattern. Destination glob contains incorrect number or type of wildcard. (** is treated as * in source glob.)"
+}
+`;
+
+exports[`When number of given wildcard in destination glob is higher than in source glob > computeName(names, srcGlob, dstGlob) > should throw an Error 7`] = `
+{
+  "Error": "Invalid glob pattern. Destination glob contains incorrect number or type of wildcard. (** is treated as * in source glob.)"
+}
+`;
+
+exports[`When number of given wildcard in destination glob is higher than in source glob > computeName(names, srcGlob, dstGlob) > should throw an Error 8`] = `
+{
+  "Error": "Invalid glob pattern. Destination glob contains incorrect number or type of wildcard. (** is treated as * in source glob.)"
+}
+`;
+
+exports[`When number of given wildcard in destination glob is higher than in source glob > computeName(names, srcGlob, dstGlob) > should throw an Error 9`] = `
+{
+  "Error": "Invalid glob pattern. Destination glob contains incorrect number or type of wildcard. (** is treated as * in source glob.)"
+}
+`;
+
+exports[`When parameters of invalid type are passed > renamer.computeName(names, srcGlob, dstGlob) > should throw a TypeError 1`] = `
+{
+  "TypeError": "Invalid type for names! Must be a string or an Array of string."
+}
+`;
+
+exports[`When parameters of invalid type are passed > renamer.computeName(names, srcGlob, dstGlob) > should throw a TypeError 2`] = `
+{
+  "TypeError": "Invalid type for names! Must be a string or an Array of string."
+}
+`;
+
+exports[`When parameters of invalid type are passed > renamer.computeName(names, srcGlob, dstGlob) > should throw a TypeError 3`] = `
+{
+  "TypeError": "Invalid type for glob pattern! Must be a non-empty string."
+}
+`;
+
+exports[`When parameters of invalid type are passed > renamer.computeName(names, srcGlob, dstGlob) > should throw a TypeError 4`] = `
+{
+  "TypeError": "Invalid type for glob pattern! Must be a non-empty string."
+}
+`;
+
+exports[`When parameters of invalid type are passed > renamer.computeName(names, srcGlob, dstGlob) > should throw a TypeError 5`] = `
+{
+  "TypeError": "Invalid type for glob pattern! Must be a non-empty string."
+}
+`;
+
+exports[`When parameters of invalid type are passed > renamer.computeName(names, srcGlob, dstGlob) > should throw a TypeError 6`] = `
+{
+  "TypeError": "Invalid type for glob pattern! Must be a non-empty string."
+}
+`;
+
+exports[`When parameters of invalid type are passed > renamer.computeName(names, srcGlob, dstGlob) > should throw a TypeError 7`] = `
+{
+  "TypeError": "Invalid type for glob pattern! Must be a non-empty string."
+}
+`;
+
+exports[`When parameters of invalid type are passed > renamer.computeName(names, srcGlob, dstGlob) > should throw a TypeError 8`] = `
+{
+  "TypeError": "Invalid names list. Array must be non-empty."
+}
+`;

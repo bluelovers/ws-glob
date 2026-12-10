@@ -1,0 +1,78 @@
+exports[`no empty > [\n  'packages/@yarn-tool/ws-changed/lib/',\n  'packages/@yarn-tool/ws-changed/',\n  'packages/ws-pkg-list/lib/',\n  'packages/@yarn-tool/find-root/'\n] 1`] = `
+{
+  "packages/": {
+    "@yarn-tool/": {
+      "ws-changed/": {
+        "lib/": {}
+      },
+      "find-root/": {}
+    },
+    "ws-pkg-list/": {
+      "lib/": {}
+    }
+  }
+}
+`;
+
+exports[`no empty > [\n  'packages/@yarn-tool/ws-changed/lib/',\n  'packages/@yarn-tool/ws-changed/',\n  'packages/ws-pkg-list/lib/',\n  'packages/@yarn-tool/find-root/'\n] 2`] = `
+[
+  [
+    "packages/",
+    {
+      "@yarn-tool/": {
+        "ws-changed/": {
+          "lib/": {}
+        },
+        "find-root/": {}
+      },
+      "ws-pkg-list/": {
+        "lib/": {}
+      }
+    }
+  ]
+]
+`;
+
+exports[`no empty > [\n  'packages/@yarn-tool/ws-changed/lib/',\n  'packages/@yarn-tool/ws-changed/',\n  'packages/ws-pkg-list/lib/',\n  'packages/@yarn-tool/find-root/'\n] 3`] = `
+[
+  [
+    "packages/",
+    [
+      [
+        "@yarn-tool/",
+        [
+          [
+            "find-root/",
+            [],
+            true
+          ],
+          [
+            "ws-changed/",
+            [
+              [
+                "lib/",
+                [],
+                true
+              ]
+            ],
+            true
+          ]
+        ],
+        null
+      ],
+      [
+        "ws-pkg-list/",
+        [
+          [
+            "lib/",
+            [],
+            true
+          ]
+        ],
+        null
+      ]
+    ],
+    null
+  ]
+]
+`;
