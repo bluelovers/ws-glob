@@ -142,9 +142,6 @@ importers:
       fs-extra:
         specifier: ^11.4.1
         version: 11.4.1
-      glob-search:
-        specifier: ^3.0.1
-        version: 'link:'
       ts-type:
         specifier: ^3.0.24
         version: 3.0.24(ts-toolbelt@9.6.0)
