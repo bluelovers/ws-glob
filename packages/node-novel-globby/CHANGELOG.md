@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.26](https://github.com/bluelovers/ws-glob/compare/node-novel-globby@2.0.25...node-novel-globby@2.0.26) (2026-12-11)
+
+
+
+### 🛠　Build System
+
+* **deps:** 更新依賴項版本 ([35fe667](https://github.com/bluelovers/ws-glob/commit/35fe66721eb3e11fbd07dbc0b63db82e8defa811))
+
+
 ## [2.0.25](https://github.com/bluelovers/ws-glob/compare/node-novel-globby@2.0.24...node-novel-globby@2.0.25) (2026-12-10)
 
 

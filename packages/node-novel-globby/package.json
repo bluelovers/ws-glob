@@ -1,6 +1,6 @@
 {
   "name": "node-novel-globby",
-  "version": "2.0.25",
+  "version": "2.0.26",
   "description": "globby with sort id/chinese/fullwidth number for node-novel",
   "keywords": [
     "alphanum",
@@ -61,14 +61,14 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@lazy-glob/sort-tree": "^1.0.14",
-    "@lazy-glob/util": "^1.0.13",
+    "@lazy-glob/sort-tree": "^1.0.15",
+    "@lazy-glob/util": "^1.0.14",
     "@node-novel/normalize": "^2.0.0",
     "@node-novel/sort": "^1.0.23",
     "@types/bluebird": "*",
     "@types/globby": "<8 >=6.1.0",
     "bluebird": "^3.7.2",
-    "glob-tree-list": "^2.0.4",
+    "glob-tree-list": "^2.0.5",
     "globby": "<12 >=11.1.0",
     "tslib": "^2.9.1",
     "upath2": "^3.1.29"

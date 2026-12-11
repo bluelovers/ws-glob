@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.0.15](https://github.com/bluelovers/ws-glob/compare/@lazy-glob/sort-tree@1.0.14...@lazy-glob/sort-tree@1.0.15) (2026-12-11)
+
+
+
+### 🛠　Build System
+
+* **deps:** 更新依賴項版本 ([35fe667](https://github.com/bluelovers/ws-glob/commit/35fe66721eb3e11fbd07dbc0b63db82e8defa811))
+
+
 ## [1.0.14](https://github.com/bluelovers/ws-glob/compare/@lazy-glob/sort-tree@1.0.13...@lazy-glob/sort-tree@1.0.14) (2026-12-10)
 
 

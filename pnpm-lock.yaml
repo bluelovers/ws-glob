@@ -58,7 +58,7 @@ importers:
         specifier: ^3.0.4
         version: 3.0.4
       '@lazy-glob/rename':
-        specifier: ^1.0.9
+        specifier: ^1.0.10
         version: link:../rename
       fs-extra:
         specifier: ^11.4.1
@@ -82,16 +82,16 @@ importers:
         specifier: ^2.0.17
         version: 2.0.17
       '@lazy-glob/util':
-        specifier: ^1.0.13
+        specifier: ^1.0.14
         version: link:../util
 
   packages/@lazy-glob/sort-tree:
     dependencies:
       '@lazy-glob/sort-entries':
-        specifier: ^1.0.13
+        specifier: ^1.0.14
         version: link:../sort-entries
       '@lazy-glob/util':
-        specifier: ^1.0.13
+        specifier: ^1.0.14
         version: link:../util
       '@node-novel/normalize':
         specifier: ^2.0.0
@@ -100,7 +100,7 @@ importers:
         specifier: ^1.0.23
         version: 1.0.23
       glob-tree-list:
-        specifier: ^2.0.4
+        specifier: ^2.0.5
         version: link:../../glob-tree-list
       tslib:
         specifier: ^2.9.1
@@ -164,10 +164,10 @@ importers:
         specifier: ^2.0.17
         version: 2.0.17
       '@lazy-glob/sort-entries':
-        specifier: ^1.0.13
+        specifier: ^1.0.14
         version: link:../@lazy-glob/sort-entries
       '@lazy-glob/util':
-        specifier: ^1.0.13
+        specifier: ^1.0.14
         version: link:../@lazy-glob/util
       upath2:
         specifier: ^3.1.29
@@ -176,10 +176,10 @@ importers:
   packages/node-novel-globby:
     dependencies:
       '@lazy-glob/sort-tree':
-        specifier: ^1.0.14
+        specifier: ^1.0.15
         version: link:../@lazy-glob/sort-tree
       '@lazy-glob/util':
-        specifier: ^1.0.13
+        specifier: ^1.0.14
         version: link:../@lazy-glob/util
       '@node-novel/normalize':
         specifier: ^2.0.0
@@ -197,7 +197,7 @@ importers:
         specifier: ^3.7.2
         version: 3.7.2
       glob-tree-list:
-        specifier: ^2.0.4
+        specifier: ^2.0.5
         version: link:../glob-tree-list
       globby:
         specifier: <12 >=11.1.0
