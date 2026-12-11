@@ -37,7 +37,7 @@
     "@node-novel/normalize": "^2.0.0",
     "@node-novel/sort": "^1.0.23",
     "glob-tree-list": "^2.0.4",
-    "tslib": "^2.0.0"
+    "tslib": "^2.9.1"
   },
   "publishConfig": {
     "access": "public"

@@ -31,7 +31,7 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "tslib": "^2.0.0"
+    "tslib": "^2.9.1"
   },
   "publishConfig": {
     "access": "public"

@@ -63,14 +63,17 @@
   },
   "dependencies": {
     "@bluelovers/string-natural-compare": "^2.0.17",
+    "@clack/prompts": "^1.9.0",
     "@yarn-tool/find-root": "^2.0.37",
-    "bluebird": "^3.0.0",
+    "bluebird": "^3.7.2",
     "chai": "<5 >=4.4.1",
     "fast-glob": "^3.3.3",
-    "fs-extra": "^11.0.0",
-    "ts-type": "^3.0.0",
-    "tslib": "^2.0.0",
-    "upath2": "^3.0.0"
+    "fs-extra": "^11.4.1",
+    "glob-search": "^3.0.1",
+    "ts-type": "^3.0.24",
+    "tslib": "^2.9.1",
+    "upath2": "^3.1.29",
+    "yargs": "^18.2.1"
   },
   "gitHead": "abd32e1be69b41f53f982edf0f11b65a491014c8"
 }
