@@ -1,6 +1,6 @@
 {
   "name": "glob-search",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "description": "glob search from current cwd up to root or stopPath",
   "keywords": [
     "dir",

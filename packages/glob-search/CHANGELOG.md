@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.0.3](https://github.com/bluelovers/ws-glob/compare/glob-search@3.0.2...glob-search@3.0.3) (2026-12-11)
+
+
+
+### 🔖　Miscellaneous
+
+* . ([b3e033d](https://github.com/bluelovers/ws-glob/commit/b3e033d1027b5783bd7b228a847e662b19e793af))
+
+
 ## [3.0.2](https://github.com/bluelovers/ws-glob/compare/glob-search@3.0.1...glob-search@3.0.2) (2026-12-11)
 
 
